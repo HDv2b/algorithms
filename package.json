@@ -1,0 +1,22 @@
+{
+	"name": "algorithms",
+	"version": "1.0.0",
+	"description": "Collection of hand-coded algorithms too prove to myself I can still do it.",
+	"main": "dist/index.js",
+	"scripts": {
+		"build": "tsc",
+		"lint": "biome check --write .",
+		"format": "biome format --write ."
+	},
+	"author": {
+		"name": "Hussein Duvigneau",
+		"url": "https://hdv.dev"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@types/node": "^26.6.12",
+		"typescript": "^6.0.3"
+	},
+	"private": false
+}
