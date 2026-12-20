@@ -48,4 +48,13 @@ describe("mergeSort", () => {
 			[1, 2, 3, 4, 5, 6, 7, 8, 9],
 		);
 	});
+
+  it("returns a new array without changing the input", () => {
+    const input = [3, 1, 2];
+    const result = mergeSort(input);
+
+    assert.notStrictEqual(result, input);
+    assert.deepEqual(result, [1, 2, 3]);
+    assert.deepEqual(input, [3, 1, 2]);
+  });
 });

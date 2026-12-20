@@ -1,6 +1,10 @@
 /**
  * Returns a new array sorted using the Merge Sort.
  * Uses bottom-up rather than conventional recursive midpoint splitting.
+ *
+ * Time: O(n * log(n)) - for each new element, log(n) merge steps, with up to n checks per merge.
+ * Space: O(n)
+ *
  * @param list
  */
 export function mergeSort(list: number[]): number[] {
@@ -29,6 +33,9 @@ export function mergeSort(list: number[]): number[] {
 /**
  * Takes two sorted arrays and builds a third by copying the lowest value from each one.
  * Once one array is used, the remainders in the other array are copied over
+ *
+ * Time: O(a+b) simplifies to O(n) - one new element = one new check
+ *
  * @param a
  * @param b
  */
